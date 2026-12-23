@@ -1,2 +1,5 @@
-# codeaibc-agha369-fast-food
-fast-food by Muhammad Masna
+# fast-food
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/fast-food/
